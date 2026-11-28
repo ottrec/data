@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/nepean-museum HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=o4KEUuJkS9is1L7LSDe68e+3CmsAAAAAQUIPAAAAAABszxXWIpW+6oDTzIDOr7Vb; nlbi_243507=ZSE+ema7xkE7plpiaXmSIAAAAADPOkPps0n7LEXmAKFt/J5L; incap_ses_601_243507=1TuPECmq8EtUXjkgby5XCO+3CmsAAAAAALGwUMouXSjGGJ/DuqskcA==
+Cookie: visid_incap_243507=4JQXg954SPesdoFcQH5XWdtOC2sAAAAAQUIPAAAAAAAOIxdA4BRn9ZKY+fxMcWpQ; nlbi_243507=q+DQf56arVpTDK/1aXmSIAAAAABKJSZ5L8SIMztpIx2wBm2I; incap_ses_2214_243507=SoeZK17GuTCeAql5VbW5HttOC2sAAAAAP9G3rZ03PN8JC0IhEnTQIQ==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 428
+Age: 0
 Cache-Control: max-age=2764800, public
-Cache-Tags: HIT
+Cache-Tags: MISS
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Sat, 28 Nov 2026 11:19:07 GMT
-Etag: "1795864316-gzip"
+Date: Sat, 28 Nov 2026 22:03:05 GMT
+Etag: "1795903103-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Sat, 28 Nov 2026 11:11:56 GMT
+Last-Modified: Sat, 28 Nov 2026 21:58:23 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 51-46455568-46497566 NNNN CT(15 26 0) RT(1795864559191 187955) q(0 0 0 -1) r(1 1) U24
+X-Iinfo: 47-62872208-62872216 SNNN RT(1795903195418 189794) q(0 1 1 -1) r(1 1) U24
 
-17665
+17663
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -192,7 +192,7 @@ X-Iinfo: 51-46455568-46497566 NNNN CT(15 26 0) RT(1795864559191 187955) q(0 0 0 
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-090ec5d6a79db14662f778a219c0953a8a2bfef473a5667759361a494cf377fe">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-d298692ba9af1c36137e3330c3c0f07a72f61207fa9b92f8d74fe5770adef04f">
   
     
       
@@ -206,7 +206,7 @@ X-Iinfo: 51-46455568-46497566 NNNN CT(15 26 0) RT(1795864559191 187955) q(0 0 0 
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-3ac3c5ef7824efaf20f32a1fe71a93ff4864d0dcd87bdab1d4b3f0b842a7d26f">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-44532c86905025f92531cf64afed03da90b534cbe7e959f8dd83635fb26ef11a">
   
     
       
@@ -273,7 +273,7 @@ X-Iinfo: 51-46455568-46497566 NNNN CT(15 26 0) RT(1795864559191 187955) q(0 0 0 
   <div class="field field--name-field-place-hours-of-operation field--type-office-hours field--label-above">
     <h2 class="h3 field__label">Hours</h2>
           <div class="field__items">
-              <div class="field__item"><div class="office-hours office-hours office-hours-status--closed"><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Sunday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Monday : </span><span class="office-hours__item-slots">Closed</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Tuesday : </span><span class="office-hours__item-slots">Closed</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Wednesday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Thursday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Friday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Saturday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div></div></div>
+              <div class="field__item"><div class="office-hours office-hours office-hours-status--open"><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Sunday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Monday : </span><span class="office-hours__item-slots">Closed</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Tuesday : </span><span class="office-hours__item-slots">Closed</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Wednesday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Thursday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Friday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Saturday : </span><span class="office-hours__item-slots">10:00 am - 5:00 pm</span><span><br /></span></div></div></div>
               </div>
       </div>
 
