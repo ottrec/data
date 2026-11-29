@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=4JQXg954SPesdoFcQH5XWdtOC2sAAAAAQUIPAAAAAAAOIxdA4BRn9ZKY+fxMcWpQ; nlbi_243507=q+DQf56arVpTDK/1aXmSIAAAAABKJSZ5L8SIMztpIx2wBm2I; incap_ses_2214_243507=SoeZK17GuTCeAql5VbW5HttOC2sAAAAAP9G3rZ03PN8JC0IhEnTQIQ==
+Cookie: visid_incap_243507=gSMlSbNbQayyMGwMxIHMfTsLDGsAAAAAQUIPAAAAAACkPXx4nt86Tf9pV9CWq/lH; nlbi_243507=H94Wc9wJlmyjY4BbaXmSIAAAAABxrZURklOEtbvbMl+JJFms; incap_ses_2213_243507=pPrSIhNm9n9lwVYt2Se2HjsLDGsAAAAA8FQqQ2f7+flrejhWJ7XgSQ==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 303
+Age: 0
 Cache-Control: max-age=2764800, public
-Cache-Tags: HIT
+Cache-Tags: MISS
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Sat, 28 Nov 2026 22:02:14 GMT
-Etag: "1795903031-gzip"
+Date: Sun, 29 Nov 2026 11:26:08 GMT
+Etag: "1795951567-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Sat, 28 Nov 2026 21:57:11 GMT
+Last-Modified: Sun, 29 Nov 2026 11:26:07 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 47-62872208-62872216 SNNN RT(1795903195418 139108) q(0 0 0 -1) r(0 0) U24
+X-Iinfo: 54-62810767-62831840 SNNN RT(1795951419546 148290) q(0 0 0 -1) r(7 7) U24
 
-efc7
+efc9
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -192,7 +192,7 @@ efc7
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-c7bc59ba1536dcd87c4c27b1516e06bc85c580e92ff47d5bbbb03f0b7aca94e5">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-7fe289aaec6202c9b520b2b756686ae64b0d0ab4865c72760739f6478cc8a21d">
   
     
       
@@ -206,7 +206,7 @@ efc7
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-a94417c8bb167ba64ee3a6cda9724a4a6101cc964e05409679bac8c5deca7cbd">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-9575e830c70391b7e8ce8f52c04e6ee47d3f9e725dccadbc2630a75ccd2b682f">
   
     
       
@@ -273,7 +273,7 @@ efc7
   <div class="field field--name-field-place-hours-of-operation field--type-office-hours field--label-above">
     <h2 class="h3 field__label">Hours</h2>
           <div class="field__items">
-              <div class="field__item"><div class="office-hours office-hours office-hours-status--open"><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Sunday : </span><span class="office-hours__item-slots">8:00 am - 6:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Monday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Tuesday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Wednesday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Thursday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Friday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Saturday : </span><span class="office-hours__item-slots">8:00 am - 8:00 pm</span><span><br /></span></div></div></div>
+              <div class="field__item"><div class="office-hours office-hours office-hours-status--closed"><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Sunday : </span><span class="office-hours__item-slots">8:00 am - 6:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Monday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Tuesday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Wednesday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Thursday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Friday : </span><span class="office-hours__item-slots">7:00 am - 9:00 pm</span><span><br /></span></div><div class="office-hours__item"><span class="office-hours__item-label" style="width: 7.2em;">Saturday : </span><span class="office-hours__item-slots">8:00 am - 8:00 pm</span><span><br /></span></div></div></div>
               </div>
       </div>
 
