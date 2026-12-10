@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/billings-estate-national-historic-site HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=mi7O5qW6TZWxGKciYd5LnBx5GWsAAAAAQUIPAAAAAAAGFMfw04tATscRpwTyPZvH; nlbi_243507=RMCzcIsGRRVBMXaAaXmSIAAAAABD49uQJDd6yLlUlQ62Gb6B; incap_ses_176_243507=dkVaBKWCzWielge4bkdxAh15GWsAAAAAcbTH7UjuHq0T9Gq8UJodTw==
+Cookie: visid_incap_243507=p0fF8KEzRg+qtr2/qo8trxjjGmsAAAAAQUIPAAAAAADIJcHd+OuICNc08TzEOA4M; nlbi_243507=aiu/YxmoWjOZDUB4aXmSIAAAAACeSC7zJoSx+MyD2QTri3iT; incap_ses_1016_243507=wjbHQCLYqDG70bQ5w44ZDhjjGmsAAAAAvfC0xIJABIGoVZ+GJeUEsQ==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 358
+Age: 0
 Cache-Control: max-age=2764800, public
-Cache-Tags: HIT
+Cache-Tags: MISS
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Wed, 09 Dec 2026 15:52:30 GMT
-Etag: "1796831191-gzip"
+Date: Thu, 10 Dec 2026 17:36:57 GMT
+Etag: "1796924216-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Wed, 09 Dec 2026 15:46:31 GMT
+Last-Modified: Thu, 10 Dec 2026 17:36:56 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 33353) q(0 0 0 -1) r(1 1) U24
+X-Iinfo: 28-2629676-2629679 SNNy RT(1796924184711 31955) q(0 0 0 -1) r(4 4) U24
 
-19aa1
+19c02
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -37,7 +37,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 33353) q(0 0 0 -1) r(1 1) U2
 <link rel="canonical" href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/billings-estate-national-historic-site" />
 <meta name="dcterms.title" content="Billings Estate National Historic Site" />
 <meta name="dcterms.creator" content="Recreation, Cultural and Facility Services" />
-<meta name="dcterms.date" content="2026-12-07" />
+<meta name="dcterms.date" content="2026-12-09" />
 <meta name="dcterms.type" content="place" />
 <meta name="dcterms.identifier" content="71e2cfff-dc9f-4ea2-bca1-fe733c00ff15" />
 <meta name="dcterms.source" content="1031554" />
@@ -192,7 +192,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 33353) q(0 0 0 -1) r(1 1) U2
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-25f0bc3d62e42a30136bb4623a5860ce127b6241e9d8b93ce0eae625b4a27770">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-73a06e986f5016f44b0ed544bccc3f23641006bb012f72963a77c143a685e09a">
   
     
       
@@ -206,7 +206,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 33353) q(0 0 0 -1) r(1 1) U2
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-d38ce8c700e3157d025ce5012759276e10075e09543ffcd54bf002cae490701d">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-4429cbc6e9ae209d67186e318d7da122fe40cd63505a70ec3f8abe1d262a262a">
   
     
       
@@ -283,7 +283,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 33353) q(0 0 0 -1) r(1 1) U2
 
 
   
-            <div class="field field--name-field-special-hours-below field--type-string field--label-hidden field__item"><h2  class="h3">Special hours</h2>
+            <div class="field field--name-field-special-hours-below field--type-string field--label-hidden field__item"><h2  class="h3">Holiday closures</h2>
 </div>
       
 
@@ -291,7 +291,10 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 33353) q(0 0 0 -1) r(1 1) U2
 
 
   
-            <div class="clearfix text-formatted field field--name-field-special-hours-details-belo field--type-text-long field--label-hidden field__item"><p>The museum will be closed for a special event (reservations required) on December 12, 13, 19 and 20.&nbsp;</p></div>
+            <div class="clearfix text-formatted field field--name-field-special-hours-details-belo field--type-text-long field--label-hidden field__item"><p><strong>Closed for a special event </strong>(reservations required) – December 12, 13, 19, 20</p>
+<p><strong>Closed </strong>– December 21 to January 5</p>
+<p><strong>Winter operating hours will begin on Wednesday, January 6.</strong></p>
+<p>Please note that during the winter, access to the 2nd floor remains open but exhibitions are limited to the ground floor. The Ice House, Tombstone Garage and Community Cemetery are closed for the season.&nbsp;</p></div>
       
 
 
@@ -2018,7 +2021,7 @@ Thank you for considering to help out.
 <script src="/themes/custom/ottca_theme/dist/js/slider-gallery.min.js?tp2dvz" async></script>
 <script src="/sites/default/files/js/js_LGOBAu_Vx6h6WY2s156wrPbjz9it26eNE7C_B1TZSSA.js?scope=footer&amp;delta=7&amp;language=en&amp;theme=ottca_theme&amp;include=eJx9UEuOwyAMvRAJm7kPMsRD3TEYgdMkPX2JOqpKF91Y7-NnW_Yi2rRC-bH-BadrmxgUmxrclSn_2aWuBXj-p-aXcW9MC1ZLWTFWUJJsokhkdArRxl4--QxX2EcxGYb7Yc9iRDWA0wsmtP5g2Jj6Be9qEGYorYcl9hmDd97lKEhug_zE4QLqRT-ddZ83WiKORgu178E6iqRIqVS54QQZ-FAK46bnP1yEM3uYImUtrq31hod9J93ZsHpymDwudmBTYMKs31vWppLojvUBEHKvrg"></script>
 
-  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=17&cb=110556007" async></script></body>
+  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=17&cb=1668543448" async></script></body>
 </html>
 
 

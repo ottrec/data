@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/st-laurent-complex HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=mi7O5qW6TZWxGKciYd5LnBx5GWsAAAAAQUIPAAAAAAAGFMfw04tATscRpwTyPZvH; nlbi_243507=RMCzcIsGRRVBMXaAaXmSIAAAAABD49uQJDd6yLlUlQ62Gb6B; incap_ses_176_243507=dkVaBKWCzWielge4bkdxAh15GWsAAAAAcbTH7UjuHq0T9Gq8UJodTw==
+Cookie: visid_incap_243507=p0fF8KEzRg+qtr2/qo8trxjjGmsAAAAAQUIPAAAAAADIJcHd+OuICNc08TzEOA4M; nlbi_243507=aiu/YxmoWjOZDUB4aXmSIAAAAACeSC7zJoSx+MyD2QTri3iT; incap_ses_1016_243507=wjbHQCLYqDG70bQ5w44ZDhjjGmsAAAAAvfC0xIJABIGoVZ+GJeUEsQ==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 39
+Age: 0
 Cache-Control: max-age=2764800, public
-Cache-Tags: HIT
+Cache-Tags: MISS
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Wed, 09 Dec 2026 15:56:18 GMT
-Etag: "1796831737-gzip"
+Date: Thu, 10 Dec 2026 17:40:51 GMT
+Etag: "1796924451-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Wed, 09 Dec 2026 15:55:37 GMT
+Last-Modified: Thu, 10 Dec 2026 17:40:51 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 261400) q(0 0 0 -1) r(1 1) U24
+X-Iinfo: 28-2629676-2629679 SNNy RT(1796924184711 266347) q(0 0 0 -1) r(5 5) U24
 
-16c66
+16cdf
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -37,7 +37,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 261400) q(0 0 0 -1) r(1 1) U
 <link rel="canonical" href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex" />
 <meta name="dcterms.title" content="St. Laurent Complex" />
 <meta name="dcterms.creator" content="Recreation, Cultural and Facility Services" />
-<meta name="dcterms.date" content="2026-12-07" />
+<meta name="dcterms.date" content="2026-12-09" />
 <meta name="dcterms.type" content="place" />
 <meta name="dcterms.identifier" content="8c66f394-082c-4a5a-a02e-32fce36663bb" />
 <meta name="dcterms.source" content="1031634" />
@@ -192,7 +192,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 261400) q(0 0 0 -1) r(1 1) U
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-3a705c7a5e07dbf25e93d36d44691d6669721fb8cef278e2b42789087b0d76f1">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-892bc553b556288a489337527b54274e9cb48beb622347d144ecaebe952a719f">
   
     
       
@@ -206,7 +206,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 261400) q(0 0 0 -1) r(1 1) U
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-d37ac72f8ec1e09c467074cc515709f2c4ee7c959088b58a07463166efb8c27b">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-2f78f80e07b32cf6cc9b13db3f6ae9868185f63c303177e89f02ace04fd0d9ff">
   
     
       
@@ -269,7 +269,7 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 261400) q(0 0 0 -1) r(1 1) U
 
 
   
-            <div class="field field--name-field-special-hours field--type-string field--label-hidden field__item"><h2  class="h3">Winter Break hours</h2>
+            <div class="field field--name-field-special-hours field--type-string field--label-hidden field__item"><h2  class="h3">Schedule change</h2>
 </div>
       
 
@@ -278,6 +278,14 @@ X-Iinfo: 35-63472798-63472824 SNNN RT(1796831517424 261400) q(0 0 0 -1) r(1 1) U
 
   
             <div class="clearfix text-formatted field field--name-field-hours-details field--type-text-long field--label-hidden field__item"><ul>
+<li><strong>December 14 to 18</strong>
+<ul>
+<li>Dance Studio closed</li>
+</ul>
+</li>
+</ul>
+<h3>Winter Break hours</h3>
+<ul>
 <li><strong>December 25 and 26</strong><span>, closed</span></li>
 <li><strong>Friday, January 1</strong><span>, closed</span></li>
 </ul></div>
