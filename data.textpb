@@ -8,7 +8,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/albion-heatherington-recreation-centre"
     _date {
-      seconds: 1797393649
+      seconds: 1797436851
     }
   }
   address:
@@ -30,7 +30,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/alcide-trudeau-park-fieldhouse"
     _date {
-      seconds: 1797393651
+      seconds: 1797436853
     }
   }
   address:
@@ -52,7 +52,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/alexander-community-centre"
     _date {
-      seconds: 1797393653
+      seconds: 1797436856
     }
   }
   address:
@@ -71,7 +71,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/alfred-taylor-recreation-centre"
     _date {
-      seconds: 1797393655
+      seconds: 1797436858
     }
   }
   address:
@@ -91,7 +91,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/aquaview-community-hall"
     _date {
-      seconds: 1797393657
+      seconds: 1797436860
     }
   }
   address:
@@ -111,7 +111,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bayshore-community-building"
     _date {
-      seconds: 1797393659
+      seconds: 1797436862
     }
   }
   address:
@@ -132,7 +132,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/beacon-hill-north-community-centre"
     _date {
-      seconds: 1797393661
+      seconds: 1797436864
     }
   }
   address:
@@ -151,7 +151,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bearbrook-community-building"
     _date {
-      seconds: 1797393663
+      seconds: 1797436866
     }
   }
   address:
@@ -170,7 +170,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bearbrook-pool"
     _date {
-      seconds: 1797393665
+      seconds: 1797436868
     }
   }
   address:
@@ -188,7 +188,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/beaverbrook-pool-kanata"
     _date {
-      seconds: 1797393667
+      seconds: 1797436870
     }
   }
   address:
@@ -206,7 +206,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena"
     _date {
-      seconds: 1797393669
+      seconds: 1797436873
     }
   }
   address:
@@ -235,7 +235,7 @@ facilities {
     "</li>\n"
     "</ul>"
   schedule_groups {
-    label: "Drop-in schedule - ice sports"
+    label: "Drop-in schedule - Ice Sports"
     _title: "Ice Sports"
     schedules {
       caption: "Bell Centennial Arena - ice sports - September 2 to December 30"
@@ -306,13 +306,82 @@ facilities {
         }
       }
     }
+    schedules {
+      caption: "Bell Centennial Arena - Ice Sports - January 2 to March 20"
+      _name: "ice sports"
+      _date: "January 2 to March 20"
+      _from: 1020
+      _to: 3200
+      days: "Monday"
+      days: "Tuesday"
+      days: "Wednesday"
+      days: "Thursday"
+      days: "Friday"
+      days: "Saturday"
+      days: "Sunday"
+      _daydates: 2
+      _daydates: 3
+      _daydates: 4
+      _daydates: 5
+      _daydates: 6
+      _daydates: 7
+      _daydates: 1
+      activities {
+        label: "Figure Skating (6+)"
+        _name: "figure skate 6+"
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+          times {
+            label: "9 - 9:50 pm"
+            _start: 1260
+            _end: 1310
+            _wkday: SATURDAY
+          }
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Ringette - Youth (10 to 14 years)"
+        _name: "ringette - youth (10 to 14 years)"
+        days {
+        }
+        days {
+        }
+        days {
+          times {
+            label: "5 - 5:50 pm"
+            _start: 1020
+            _end: 1070
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+      }
+    }
     reservation_links {
       label: "Ice sports - Reserve a spot at Bell Centennial Arena"
       url: "https://reservation.frontdesksuite.ca/rcfs/BellCentennial"
     }
   }
   schedule_groups {
-    label: "Drop-in schedule - skating"
+    label: "Drop-in schedule - Skating"
     _title: "Skating"
     schedule_changes_html:
       "<ul>\n"
@@ -382,6 +451,57 @@ facilities {
         }
       }
     }
+    schedules {
+      caption: "Bell Centennial Arena - Skating - January 2 to March 20"
+      _name: "skating"
+      _date: "January 2 to March 20"
+      _from: 1020
+      _to: 3200
+      days: "Monday"
+      days: "Tuesday"
+      days: "Wednesday"
+      days: "Thursday"
+      days: "Friday"
+      days: "Saturday"
+      days: "Sunday"
+      _daydates: 2
+      _daydates: 3
+      _daydates: 4
+      _daydates: 5
+      _daydates: 6
+      _daydates: 7
+      _daydates: 1
+      activities {
+        label: "Public Skating"
+        _name: "public skate"
+        days {
+        }
+        days {
+        }
+        days {
+          times {
+            label: "4 - 4:50 pm"
+            _start: 960
+            _end: 1010
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+        }
+        days {
+        }
+        days {
+          times {
+            label: "8 - 8:50 pm"
+            _start: 1200
+            _end: 1250
+            _wkday: SATURDAY
+          }
+        }
+        days {
+        }
+      }
+    }
     _noresv: true
   }
 }
@@ -396,7 +516,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/belltown-dome"
     _date {
-      seconds: 1797393671
+      seconds: 1797436874
     }
   }
   address:
@@ -414,7 +534,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ben-franklin-place"
     _date {
-      seconds: 1797393673
+      seconds: 1797436876
     }
   }
   address:
@@ -435,7 +555,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ben-franklin-place-rink"
     _date {
-      seconds: 1797393675
+      seconds: 1797436877
     }
   }
   address:
@@ -452,7 +572,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena"
     _date {
-      seconds: 1797393677
+      seconds: 1797436880
     }
   }
   address:
@@ -732,7 +852,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/billings-estate-national-historic-site"
     _date {
-      seconds: 1797393679
+      seconds: 1797436881
     }
   }
   address:
@@ -755,7 +875,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans"
     _date {
-      seconds: 1797393680
+      seconds: 1797436883
     }
   }
   address:
@@ -2325,8 +2445,8 @@ facilities {
     }
   }
   schedule_groups {
-    label: "Drop-in schedule - swim and aquafitness"
-    _title: "Swim And Aquafitness"
+    label: "Drop-in schedule - Swimming and Aquafitness"
+    _title: "Swimming And Aquafitness"
     schedule_changes_html:
       "<ul>\n"
       "<li><strong>Monday, December 21 to Sunday, January 3</strong>\n"
@@ -2824,10 +2944,505 @@ facilities {
         }
       }
     }
+    schedules {
+      caption: "Bob MacQuarrie Recreation Complex - Orléans - Swimming and Aquafitness - January 4 to March 14"
+      _name: "swimming and aquafitness"
+      _date: "January 4 to March 14"
+      _from: 1040
+      _to: 3140
+      days: "Monday"
+      days: "Tuesday"
+      days: "Wednesday"
+      days: "Thursday"
+      days: "Friday"
+      days: "Saturday"
+      days: "Sunday"
+      _daydates: 2
+      _daydates: 3
+      _daydates: 4
+      _daydates: 5
+      _daydates: 6
+      _daydates: 7
+      _daydates: 1
+      activities {
+        label: "Aquafit - Deep"
+        _name: "aquafit - deep"
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: MONDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: MONDAY
+          }
+          times {
+            label: "7:30 - 8:25 pm"
+            _start: 1170
+            _end: 1225
+            _wkday: MONDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: TUESDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: TUESDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: WEDNESDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: THURSDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: FRIDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: FRIDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: SATURDAY
+          }
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Aquafit - Shallow"
+        _name: "aquafit - shallow"
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: MONDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: MONDAY
+          }
+          times {
+            label: "7:30 - 8:25 pm"
+            _start: 1170
+            _end: 1225
+            _wkday: MONDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: TUESDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: TUESDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: WEDNESDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: THURSDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: FRIDAY
+          }
+          times {
+            label: "9 am - 9:55 pm"
+            _start: 540
+            _end: 1315
+            _wkday: FRIDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: SATURDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 8:55 am"
+            _start: 480
+            _end: 535
+            _wkday: SUNDAY
+          }
+        }
+      }
+      activities {
+        label: "Aquafit Lite - Warm Pool"
+        _name: "aquafit lite - warm pool"
+        days {
+          times {
+            label: "1 - 1:55 pm"
+            _start: 780
+            _end: 835
+            _wkday: MONDAY
+          }
+        }
+        days {
+          times {
+            label: "1 - 1:55 pm"
+            _start: 780
+            _end: 835
+            _wkday: TUESDAY
+          }
+        }
+        days {
+          times {
+            label: "1 - 1:55 pm"
+            _start: 780
+            _end: 835
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+          times {
+            label: "1 - 1:55 pm"
+            _start: 780
+            _end: 835
+            _wkday: THURSDAY
+          }
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Aquafit - Therapeutic Pool"
+        _name: "aquafit - therapeutic pool"
+        days {
+          times {
+            label: "7 - 7:55 am"
+            _start: 420
+            _end: 475
+            _wkday: MONDAY
+          }
+        }
+        days {
+          times {
+            label: "7 - 7:55 am"
+            _start: 420
+            _end: 475
+            _wkday: TUESDAY
+          }
+        }
+        days {
+          times {
+            label: "7 - 7:55 am"
+            _start: 420
+            _end: 475
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+          times {
+            label: "7 - 7:55 am"
+            _start: 420
+            _end: 475
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "7 - 7:55 am"
+            _start: 420
+            _end: 475
+            _wkday: FRIDAY
+          }
+        }
+        days {
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Lane Swim"
+        _name: "lane swim"
+        days {
+          times {
+            label: "11 am - 1 pm"
+            _start: 660
+            _end: 780
+            _wkday: MONDAY
+          }
+        }
+        days {
+        }
+        days {
+          times {
+            label: "10 am - 1 pm"
+            _start: 600
+            _end: 780
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+        }
+        days {
+          times {
+            label: "11 am - 1 pm"
+            _start: 660
+            _end: 780
+            _wkday: FRIDAY
+          }
+        }
+        days {
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Lane Swim - 25 m pool"
+        _name: "lane swim - 25 m pool"
+        days {
+          times {
+            label: "6 - 8 am"
+            _start: 360
+            _end: 480
+            _wkday: MONDAY
+          }
+        }
+        days {
+          times {
+            label: "10 am - 2 pm"
+            _start: 600
+            _end: 840
+            _wkday: TUESDAY
+          }
+          times {
+            label: "9 - 10 pm"
+            _start: 1260
+            _end: 1320
+            _wkday: TUESDAY
+          }
+        }
+        days {
+          times {
+            label: "6 - 8 am"
+            _start: 360
+            _end: 480
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+          times {
+            label: "10 am - 2 pm"
+            _start: 600
+            _end: 840
+            _wkday: THURSDAY
+          }
+          times {
+            label: "9:30 - 10:30 pm"
+            _start: 1290
+            _end: 1350
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "6 - 8 am"
+            _start: 360
+            _end: 480
+            _wkday: FRIDAY
+          }
+        }
+        days {
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Public Swim - 25 m pool"
+        _name: "public swim - 25 m pool"
+        days {
+        }
+        days {
+          times {
+            label: "2 - 4 pm"
+            _start: 840
+            _end: 960
+            _wkday: TUESDAY
+          }
+        }
+        days {
+        }
+        days {
+          times {
+            label: "2 - 4 pm"
+            _start: 840
+            _end: 960
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "7:30 - 8:30 pm"
+            _start: 1170
+            _end: 1230
+            _wkday: FRIDAY
+          }
+        }
+        days {
+          times {
+            label: "1:30 - 4 pm"
+            _start: 810
+            _end: 960
+            _wkday: SATURDAY
+          }
+        }
+        days {
+          times {
+            label: "1:30 - 4 pm"
+            _start: 810
+            _end: 960
+            _wkday: SUNDAY
+          }
+        }
+      }
+      activities {
+        label: "Public Swim - Therapeutic pool"
+        _name: "public swim - therapeutic pool"
+        days {
+        }
+        days {
+          times {
+            label: "10 am - noon"
+            _start: 600
+            _end: 720
+            _wkday: TUESDAY
+          }
+        }
+        days {
+        }
+        days {
+          times {
+            label: "10 - 11 am"
+            _start: 600
+            _end: 660
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "11 am - noon"
+            _start: 660
+            _end: 720
+            _wkday: FRIDAY
+          }
+          times {
+            label: "7:30 - 8:30 pm"
+            _start: 1170
+            _end: 1230
+            _wkday: FRIDAY
+          }
+        }
+        days {
+          times {
+            label: "2:30 - 4 pm"
+            _start: 870
+            _end: 960
+            _wkday: SATURDAY
+          }
+        }
+        days {
+          times {
+            label: "1:30 - 4 pm"
+            _start: 810
+            _end: 960
+            _wkday: SUNDAY
+          }
+        }
+      }
+    }
     _noresv: true
   }
   schedule_groups {
-    label: "Drop-in schedule - weight and cardio room"
+    label: "Drop-in schedule - Weight and Cardio Room"
     _title: "Weight And Cardio Room"
     schedule_changes_html:
       "<ul>\n"
@@ -2838,7 +3453,7 @@ facilities {
       "</li>\n"
       "</ul>"
     schedules {
-      caption: "Bob MacQuarrie Recreation Complex - Orléans - weight and cardio room"
+      caption: "Bob MacQuarrie Recreation Complex - Orléans - Weight and Cardio Room"
       _name: "weight and cardio room"
       days: "Monday"
       days: "Tuesday"
@@ -2855,7 +3470,7 @@ facilities {
       _daydates: 7
       _daydates: 1
       activities {
-        label: "Weight and cardio room"
+        label: "Weight and Cardio Room"
         _name: "weight and cardio room"
         days {
           times {
@@ -3352,7 +3967,7 @@ facilities {
     }
   }
   schedule_groups {
-    label: "Drop-in schedule - squash and racquetball"
+    label: "Drop-in schedule - Squash and Racquetball"
     _title: "Squash And Racquetball"
     schedule_changes_html:
       "<ul>\n"
@@ -3363,7 +3978,7 @@ facilities {
       "</li>\n"
       "</ul>"
     schedules {
-      caption: "Bob MacQuarrie Recreation Complex - Orléans - squash and racquetball"
+      caption: "Bob MacQuarrie Recreation Complex - Orléans - Squash and Racquetball"
       _name: "squash and racquetball"
       days: "Monday"
       days: "Tuesday"
@@ -4516,7 +5131,7 @@ facilities {
     }
   }
   schedule_groups {
-    label: "Drop-in schedule - skating"
+    label: "Drop-in schedule - Skating"
     _title: "Skating"
     schedule_changes_html:
       "<ul>\n"
@@ -4533,7 +5148,7 @@ facilities {
       "</li>\n"
       "</ul>"
     schedules {
-      caption: "Bob MacQuarrie Recreation Complex-Orléans - skating - September 21, 2026 to April 16, 2027"
+      caption: "Bob MacQuarrie Recreation Complex-Orléans - Skating - September 21, 2026 to April 16, 2027"
       _name: "orléans - skating"
       _date: "September 21, 2026 to April 16, 2027"
       _from: 202609210
@@ -4651,7 +5266,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-monette-community-centre"
     _date {
-      seconds: 1797393683
+      seconds: 1797436886
     }
   }
   address:
@@ -4671,7 +5286,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/brewer-pool-and-arena"
     _date {
-      seconds: 1797393684
+      seconds: 1797436887
     }
   }
   address:
@@ -5086,8 +5701,8 @@ facilities {
     _noresv: true
   }
   schedule_groups {
-    label: "Drop-in schedule - swim and aquafitness"
-    _title: "Swim And Aquafitness"
+    label: "Drop-in schedule - Swimming and Aquafitness"
+    _title: "Swimming And Aquafitness"
     schedules {
       caption: "Brewer Pool - swim and aquafitness - September 14 to December 21"
       _name: "swim and aquafitness"
@@ -5313,6 +5928,255 @@ facilities {
         }
       }
     }
+    schedules {
+      caption: "Brewer Pool and Arena - Swimming and Aquafitness - January 4 to March 12"
+      _name: "swimming and aquafitness"
+      _date: "January 4 to March 12"
+      _from: 1040
+      _to: 3120
+      days: "Monday"
+      days: "Tuesday"
+      days: "Wednesday"
+      days: "Thursday"
+      days: "Friday"
+      days: "Saturday"
+      days: "Sunday"
+      _daydates: 2
+      _daydates: 3
+      _daydates: 4
+      _daydates: 5
+      _daydates: 6
+      _daydates: 7
+      _daydates: 1
+      activities {
+        label: "Aquafit"
+        _name: "aquafit"
+        days {
+        }
+        days {
+          times {
+            label: "9:05 - 10 am"
+            _start: 545
+            _end: 600
+            _wkday: TUESDAY
+          }
+          times {
+            label: "10 - 10:55 am"
+            _start: 600
+            _end: 655
+            _wkday: TUESDAY
+          }
+        }
+        days {
+          times {
+            label: "9:35 - 10:30 am"
+            _start: 575
+            _end: 630
+            _wkday: WEDNESDAY
+          }
+          times {
+            label: "10:30 - 11:25 am"
+            _start: 630
+            _end: 685
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+          times {
+            label: "9:05 - 10 am"
+            _start: 545
+            _end: 600
+            _wkday: THURSDAY
+          }
+          times {
+            label: "10 - 10:55 am"
+            _start: 600
+            _end: 655
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "9:35 - 10:30 am"
+            _start: 575
+            _end: 630
+            _wkday: FRIDAY
+          }
+          times {
+            label: "10:30 - 11:25 am"
+            _start: 630
+            _end: 685
+            _wkday: FRIDAY
+          }
+        }
+        days {
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Lane Swim"
+        _name: "lane swim"
+        days {
+          times {
+            label: "7:30 - 8:30 am"
+            _start: 450
+            _end: 510
+            _wkday: MONDAY
+          }
+          times {
+            label: "9:30 am - 1 pm"
+            _start: 570
+            _end: 780
+            _wkday: MONDAY
+          }
+          times {
+            label: "8:35 - 10 pm"
+            _start: 1235
+            _end: 1320
+            _wkday: MONDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 9 am"
+            _start: 480
+            _end: 540
+            _wkday: TUESDAY
+          }
+          times {
+            label: "11 am - noon"
+            _start: 660
+            _end: 720
+            _wkday: TUESDAY
+          }
+          times {
+            label: "8 - 9 pm"
+            _start: 1200
+            _end: 1260
+            _wkday: TUESDAY
+          }
+        }
+        days {
+          times {
+            label: "7:30 - 8:30 am"
+            _start: 450
+            _end: 510
+            _wkday: WEDNESDAY
+          }
+          times {
+            label: "11:30 am - 1 pm"
+            _start: 690
+            _end: 780
+            _wkday: WEDNESDAY
+          }
+          times {
+            label: "8 - 10 pm"
+            _start: 1200
+            _end: 1320
+            _wkday: WEDNESDAY
+          }
+        }
+        days {
+          times {
+            label: "8 - 9 am"
+            _start: 480
+            _end: 540
+            _wkday: THURSDAY
+          }
+          times {
+            label: "11 am - noon"
+            _start: 660
+            _end: 720
+            _wkday: THURSDAY
+          }
+        }
+        days {
+          times {
+            label: "7:30 - 8:30 am"
+            _start: 450
+            _end: 510
+            _wkday: FRIDAY
+          }
+          times {
+            label: "11:30 am - 1 pm"
+            _start: 690
+            _end: 780
+            _wkday: FRIDAY
+          }
+        }
+        days {
+          times {
+            label: "7:30 - 9 am"
+            _start: 450
+            _end: 540
+            _wkday: SATURDAY
+          }
+          times {
+            label: "Noon - 1:30 PM"
+            _start: 720
+            _end: 810
+            _wkday: SATURDAY
+          }
+        }
+        days {
+        }
+      }
+      activities {
+        label: "Lane Swim - Shared pool"
+        _name: "lane swim - shared pool"
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+          times {
+            label: "12:30 - 2 pm"
+            _start: 750
+            _end: 840
+            _wkday: SUNDAY
+          }
+        }
+      }
+      activities {
+        label: "Public Swim"
+        _name: "public swim"
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+        }
+        days {
+          times {
+            label: "1:30 - 2:30 pm"
+            _start: 810
+            _end: 870
+            _wkday: SATURDAY
+          }
+        }
+        days {
+          times {
+            label: "2 - 3 pm"
+            _start: 840
+            _end: 900
+            _wkday: SUNDAY
+          }
+        }
+      }
+    }
     _noresv: true
   }
   schedule_groups {
@@ -5417,7 +6281,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bridlewood-community-centre"
     _date {
-      seconds: 1797393687
+      seconds: 1797436890
     }
   }
   address:
@@ -5444,7 +6308,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/canterbury-recreation-complex"
     _date {
-      seconds: 1797393689
+      seconds: 1797436891
     }
   }
   address:
@@ -6539,7 +7403,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn"
     _date {
-      seconds: 1797393690
+      seconds: 1797436893
     }
   }
   address:
@@ -12355,7 +13219,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/carleton-heights-community-centre"
     _date {
-      seconds: 1797393692
+      seconds: 1797436895
     }
   }
   address:
@@ -12458,7 +13322,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/carlington-recreation-centre"
     _date {
-      seconds: 1797393695
+      seconds: 1797436898
     }
   }
   address:
@@ -12475,7 +13339,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/carp-memorial-hall"
     _date {
-      seconds: 1797393697
+      seconds: 1797436900
     }
   }
   address:
@@ -12497,7 +13361,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/champagne-fitness-centre"
     _date {
-      seconds: 1797393700
+      seconds: 1797436905
     }
   }
   address:
@@ -12962,7 +13826,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/chapman-mills-community-building"
     _date {
-      seconds: 1797393703
+      seconds: 1797436906
     }
   }
   address:
@@ -12985,7 +13849,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/charlie-conacher-community-building"
     _date {
-      seconds: 1797393706
+      seconds: 1797436908
     }
   }
   address:
@@ -13009,7 +13873,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/churchill-seniors-centre"
     _date {
-      seconds: 1797393707
+      seconds: 1797436910
     }
   }
   address:
@@ -13145,7 +14009,7 @@ facilities {
     url:
       "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/constance-and-buckhams-bay-community-centre"
     _date {
-      seconds: 1797393709
+      seconds: 1797436912
     }
   }
   address:
@@ -13162,7 +14026,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/corkstown-pool"
     _date {
-      seconds: 1797393711
+      seconds: 1797436914
     }
   }
   address:
@@ -13180,7 +14044,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/craig-henry-community-building"
     _date {
-      seconds: 1797393713
+      seconds: 1797436916
     }
   }
   address:
@@ -13197,7 +14061,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/crestview-pool"
     _date {
-      seconds: 1797393715
+      seconds: 1797436918
     }
   }
   address:
@@ -13215,7 +14079,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cumberland-heritage-village-museum"
     _date {
-      seconds: 1797393717
+      seconds: 1797436919
     }
   }
   address:
@@ -13245,7 +14109,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/deborah-anne-kirwan-pool"
     _date {
-      seconds: 1797393719
+      seconds: 1797436921
     }
   }
   address:
@@ -13878,7 +14742,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/dempsey-community-centre"
     _date {
-      seconds: 1797393720
+      seconds: 1797436923
     }
   }
   address:
@@ -14071,7 +14935,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/diane-deans-greenboro-community-centre"
     _date {
-      seconds: 1797393723
+      seconds: 1797436926
     }
   }
   address:
@@ -14094,9 +14958,9 @@ facilities {
     _title: "Winter Break"
     schedule_changes_html:
       "<ul>\n"
-      "<li><strong>Monday, December 21 to Saturday, January 2</strong>\n"
+      "<li><strong>December 13 to January 3</strong>\n"
       "<ul>\n"
-      "<li><span>Gymnasium drop-ins cancelled</span></li>\n"
+      "<li><span>Gymnasium drop-ins cancelled.</span></li>\n"
       "</ul>\n"
       "</li>\n"
       "</ul>"
@@ -15336,18 +16200,18 @@ facilities {
     _title: "Gymnasium Sports"
     schedule_changes_html:
       "<ul>\n"
-      "<li><strong>Monday, December 21 to Saturday, January 2</strong>\n"
+      "<li><strong>December 13 to January 3</strong>\n"
       "<ul>\n"
       "<li><span>Gymnasium drop-ins cancelled</span></li>\n"
       "</ul>\n"
       "</li>\n"
       "</ul>"
     schedules {
-      caption: "Diane Deans Greenboro Community Centre - gymnasium sports - September 14 to December 13"
+      caption: "Diane Deans Greenboro Community Centre - Gymnasium Sports - January 4 to May 31"
       _name: "gymnasium sports"
-      _date: "September 14 to December 13"
-      _from: 9140
-      _to: 12130
+      _date: "January 4 to May 31"
+      _from: 1040
+      _to: 5310
       days: "Monday"
       days: "Tuesday"
       days: "Wednesday"
@@ -15363,8 +16227,8 @@ facilities {
       _daydates: 7
       _daydates: 1
       activities {
-        label: "Badminton (13+)"
-        _name: "badminton 13+"
+        label: "Badminton - Adult"
+        _name: "badminton - adult"
         days {
           times {
             label: "12:30 - 1:30 pm"
@@ -15393,8 +16257,8 @@ facilities {
         }
       }
       activities {
-        label: "Badminton - Parent with child (6 to 17)"
-        _name: "badminton - parent with child (6 to 17)"
+        label: "Badminton - Family"
+        _name: "badminton - family"
         days {
         }
         days {
@@ -15417,9 +16281,8 @@ facilities {
         }
       }
       activities {
-        label: "Kinderplay *Reservation not required"
+        label: "Kinderplay"
         _name: "kinderplay"
-        _resv: false
         days {
         }
         days {
@@ -15454,17 +16317,11 @@ facilities {
         }
       }
       activities {
-        label: "Pickleball - All Levels"
-        _name: "pickleball - all levels"
+        label: "Pickleball - Adult"
+        _name: "pickleball - adult"
         days {
         }
         days {
-          times {
-            label: "2 - 3 pm"
-            _start: 840
-            _end: 900
-            _wkday: TUESDAY
-          }
         }
         days {
           times {
@@ -15506,16 +16363,16 @@ facilities {
         }
         days {
           times {
-            label: "10:30 - 11:30 am"
-            _start: 630
+            label: "9:30 - 11:30 am"
+            _start: 570
             _end: 690
             _wkday: SUNDAY
           }
         }
       }
       activities {
-        label: "Pickleball - Intermediate"
-        _name: "pickleball - intermediate"
+        label: "Pickleball Intermediate - Adult"
+        _name: "pickleball intermediate - adult"
         days {
         }
         days {
@@ -15562,8 +16419,8 @@ facilities {
         }
       }
       activities {
-        label: "Volleyball - youth (13 to 17)"
-        _name: "volleyball - youth (13 to 17)"
+        label: "Volleyball - Youth"
+        _name: "volleyball - youth"
         days {
           times {
             label: "5 - 6:15 pm"
@@ -15613,7 +16470,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/dovercourt-recreation-centre"
     _date {
-      seconds: 1797393725
+      seconds: 1797436927
     }
   }
   address:
@@ -15632,7 +16489,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/earl-armstrong-arena"
     _date {
-      seconds: 1797393727
+      seconds: 1797436930
     }
   }
   address:
@@ -15751,7 +16608,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/entrance-pool"
     _date {
-      seconds: 1797393729
+      seconds: 1797436932
     }
   }
   address:
@@ -15773,7 +16630,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/eva-james-memorial-community-centre"
     _date {
-      seconds: 1797393731
+      seconds: 1797436933
     }
   }
   address:
@@ -16960,7 +17817,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fairfields-heritage-house"
     _date {
-      seconds: 1797393733
+      seconds: 1797436938
     }
   }
   address:
@@ -16980,7 +17837,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fallingbrook-community-centre"
     _date {
-      seconds: 1797393735
+      seconds: 1797436939
     }
   }
   address:
@@ -17001,7 +17858,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fisher-park-community-centre"
     _date {
-      seconds: 1797393736
+      seconds: 1797436940
     }
   }
   address:
@@ -17095,7 +17952,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/foster-farm-community-centre"
     _date {
-      seconds: 1797393739
+      seconds: 1797436944
     }
   }
   address:
@@ -17122,7 +17979,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/francois-dupuis-recreation-centre"
     _date {
-      seconds: 1797393740
+      seconds: 1797436944
     }
   }
   address:
@@ -20178,7 +21035,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena"
     _date {
-      seconds: 1797393742
+      seconds: 1797436948
     }
   }
   address:
@@ -20439,7 +21296,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/general-burns-pool"
     _date {
-      seconds: 1797393745
+      seconds: 1797436949
     }
   }
   address:
@@ -20457,7 +21314,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/genest-pool"
     _date {
-      seconds: 1797393747
+      seconds: 1797436952
     }
   }
   address:
@@ -20481,7 +21338,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/glebe-community-centre"
     _date {
-      seconds: 1797393748
+      seconds: 1797436953
     }
   }
   address:
@@ -20498,7 +21355,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/glen-cairn-community-centre"
     _date {
-      seconds: 1797393753
+      seconds: 1797436958
     }
   }
   address:
@@ -20517,7 +21374,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/glen-cairn-pool"
     _date {
-      seconds: 1797393755
+      seconds: 1797436959
     }
   }
   address:
@@ -20535,7 +21392,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/greely-community-centre"
     _date {
-      seconds: 1797393756
+      seconds: 1797436961
     }
   }
   address:
@@ -20552,7 +21409,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/heron-park-community-building"
     _date {
-      seconds: 1797393759
+      seconds: 1797436964
     }
   }
   address:
@@ -20575,7 +21432,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/heron-road-community-centre"
     _date {
-      seconds: 1797393760
+      seconds: 1797436965
     }
   }
   address:
@@ -21285,7 +22142,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/heron-seniors-centre"
     _date {
-      seconds: 1797393763
+      seconds: 1797436967
     }
   }
   address:
@@ -21999,7 +22856,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/hintonburg-community-centre"
     _date {
-      seconds: 1797393765
+      seconds: 1797436969
     }
   }
   address:
@@ -22240,7 +23097,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena"
     _date {
-      seconds: 1797393767
+      seconds: 1797436972
     }
   }
   address:
@@ -22452,7 +23309,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/hunt-club-riverside-park-community-centre"
     _date {
-      seconds: 1797393769
+      seconds: 1797436974
     }
   }
   address:
@@ -23799,7 +24656,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ja-dulude-arena"
     _date {
-      seconds: 1797393771
+      seconds: 1797436976
     }
   }
   address:
@@ -24040,7 +24897,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena"
     _date {
-      seconds: 1797393773
+      seconds: 1797436978
     }
   }
   address:
@@ -24178,7 +25035,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-purcell-community-centre"
     _date {
-      seconds: 1797393775
+      seconds: 1797436979
     }
   }
   address:
@@ -25433,33 +26290,33 @@ facilities {
         }
         days {
           times {
-            label: "1 - 2 am"
-            _start: 60
-            _end: 120
+            label: "1 - 2 pm"
+            _start: 780
+            _end: 840
             _wkday: TUESDAY
           }
         }
         days {
           times {
-            label: "1 - 2 am"
-            _start: 60
-            _end: 120
+            label: "1 - 2 pm"
+            _start: 780
+            _end: 840
             _wkday: WEDNESDAY
           }
         }
         days {
           times {
-            label: "1 - 2 am"
-            _start: 60
-            _end: 120
+            label: "1 - 2 pm"
+            _start: 780
+            _end: 840
             _wkday: THURSDAY
           }
         }
         days {
           times {
-            label: "1 - 2 am"
-            _start: 60
-            _end: 120
+            label: "1 - 2 pm"
+            _start: 780
+            _end: 840
             _wkday: FRIDAY
           }
         }
@@ -25827,7 +26684,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre"
     _date {
-      seconds: 1797393777
+      seconds: 1797436982
     }
   }
   address:
@@ -26159,7 +27016,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-tubman-chevrolet-rink"
     _date {
-      seconds: 1797393778
+      seconds: 1797436983
     }
   }
   address:
@@ -27341,7 +28198,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre"
     _date {
-      seconds: 1797393781
+      seconds: 1797436986
     }
   }
   address:
@@ -27491,7 +28348,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena"
     _date {
-      seconds: 1797393783
+      seconds: 1797436987
     }
   }
   address:
@@ -27611,7 +28468,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool"
     _date {
-      seconds: 1797393784
+      seconds: 1797436989
     }
   }
   address:
@@ -28986,7 +29843,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-seniors-centre"
     _date {
-      seconds: 1797393787
+      seconds: 1797436992
     }
   }
   address:
@@ -29437,7 +30294,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kars-recreation-hall"
     _date {
-      seconds: 1797393790
+      seconds: 1797436993
     }
   }
   address:
@@ -29457,7 +30314,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/katimavik-pool"
     _date {
-      seconds: 1797393791
+      seconds: 1797436996
     }
   }
   address:
@@ -29475,7 +30332,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/keith-brown-community-building"
     _date {
-      seconds: 1797393793
+      seconds: 1797436997
     }
   }
   address:
@@ -29496,7 +30353,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ken-ross-park-field-house"
     _date {
-      seconds: 1797393795
+      seconds: 1797437000
     }
   }
   address:
@@ -29516,7 +30373,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kenmore-community-centre"
     _date {
-      seconds: 1797393797
+      seconds: 1797437001
     }
   }
   address:
@@ -29540,7 +30397,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lansdowne-park"
     _date {
-      seconds: 1797393798
+      seconds: 1797437003
     }
   }
   address:
@@ -29620,7 +30477,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/larkin-house-community-centre"
     _date {
-      seconds: 1797393801
+      seconds: 1797437005
     }
   }
   address:
@@ -29639,7 +30496,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lindenlea-community-centre"
     _date {
-      seconds: 1797393805
+      seconds: 1797437010
     }
   }
   address:
@@ -29658,7 +30515,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lois-kemp-arena-blackburn"
     _date {
-      seconds: 1797393807
+      seconds: 1797437011
     }
   }
   address:
@@ -29989,7 +30846,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lowertown-community-centre-and-pool"
     _date {
-      seconds: 1797393808
+      seconds: 1797437013
     }
   }
   address:
@@ -31321,7 +32178,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lynwood-community-building"
     _date {
-      seconds: 1797393811
+      seconds: 1797437015
     }
   }
   address:
@@ -31338,7 +32195,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/maki-house"
     _date {
-      seconds: 1797393813
+      seconds: 1797437018
     }
   }
   address:
@@ -31355,7 +32212,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/manor-park-community-centre"
     _date {
-      seconds: 1797393815
+      seconds: 1797437020
     }
   }
   address:
@@ -31374,7 +32231,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/manotick-community-centre-and-mike-oneil-arena"
     _date {
-      seconds: 1797393816
+      seconds: 1797437021
     }
   }
   address:
@@ -31639,7 +32496,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/margaret-rywak-community-building"
     _date {
-      seconds: 1797393819
+      seconds: 1797437024
     }
   }
   address:
@@ -31663,7 +32520,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/mcnabb-arena-and-community-centre"
     _date {
-      seconds: 1797393821
+      seconds: 1797437025
     }
   }
   address:
@@ -31843,7 +32700,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/meridian-theatres-centrepointe"
     _date {
-      seconds: 1797393823
+      seconds: 1797437027
     }
   }
   address:
@@ -31860,7 +32717,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/metcalfe-community-centre-and-larry-robinson-arena"
     _date {
-      seconds: 1797393825
+      seconds: 1797437030
     }
   }
   address:
@@ -31880,7 +32737,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/michele-heights-community-centre"
     _date {
-      seconds: 1797393827
+      seconds: 1797437032
     }
   }
   address:
@@ -31912,7 +32769,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven"
     _date {
-      seconds: 1797393828
+      seconds: 1797437033
     }
   }
   address:
@@ -35408,7 +36265,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/navan-memorial-centre"
     _date {
-      seconds: 1797393831
+      seconds: 1797437035
     }
   }
   address:
@@ -35593,7 +36450,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-creative-arts-centre"
     _date {
-      seconds: 1797393833
+      seconds: 1797437038
     }
   }
   address:
@@ -35612,7 +36469,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-museum"
     _date {
-      seconds: 1797393834
+      seconds: 1797437039
     }
   }
   address:
@@ -35629,7 +36486,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-seniors-centre"
     _date {
-      seconds: 1797393837
+      seconds: 1797437041
     }
   }
   address:
@@ -35982,7 +36839,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-sportsplex"
     _date {
-      seconds: 1797393838
+      seconds: 1797437043
     }
   }
   address:
@@ -39749,7 +40606,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-visual-arts-centre"
     _date {
-      seconds: 1797393840
+      seconds: 1797437045
     }
   }
   address:
@@ -39777,7 +40634,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/notre-dame-des-champs-community-hall"
     _date {
-      seconds: 1797393843
+      seconds: 1797437048
     }
   }
   address:
@@ -39794,7 +40651,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/old-town-hall-kanata"
     _date {
-      seconds: 1797393845
+      seconds: 1797437049
     }
   }
   address:
@@ -39816,7 +40673,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/old-town-hall-community-centre"
     _date {
-      seconds: 1797393847
+      seconds: 1797437052
     }
   }
   address:
@@ -39835,7 +40692,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/osgoode-community-centre-and-stuart-holmes-arena"
     _date {
-      seconds: 1797393848
+      seconds: 1797437053
     }
   }
   address:
@@ -39947,7 +40804,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ottawa-south-community-centre"
     _date {
-      seconds: 1797393851
+      seconds: 1797437055
     }
   }
   address:
@@ -39972,7 +40829,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/overbrook-community-centre"
     _date {
-      seconds: 1797393853
+      seconds: 1797437057
     }
   }
   address:
@@ -40295,7 +41152,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pat-clark-community-centre"
     _date {
-      seconds: 1797393857
+      seconds: 1797437061
     }
   }
   address:
@@ -41018,7 +41875,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pierre-rocque-community-centre"
     _date {
-      seconds: 1797393859
+      seconds: 1797437064
     }
   }
   address:
@@ -41038,7 +41895,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pinecrest-recreation-complex"
     _date {
-      seconds: 1797393860
+      seconds: 1797437065
     }
   }
   address:
@@ -44597,7 +45454,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pinheys-point-historic-site-0"
     _date {
-      seconds: 1797393863
+      seconds: 1797437071
     }
   }
   address:
@@ -44617,7 +45474,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/plant-recreation-centre"
     _date {
-      seconds: 1797393864
+      seconds: 1797437071
     }
   }
   address:
@@ -46050,7 +46907,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/rj-kennedy-community-centre-and-arena"
     _date {
-      seconds: 1797393867
+      seconds: 1797437074
     }
   }
   address:
@@ -46129,7 +46986,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ray-friel-recreation-complex"
     _date {
-      seconds: 1797393868
+      seconds: 1797437075
     }
   }
   address:
@@ -49317,7 +50174,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata"
     _date {
-      seconds: 1797393870
+      seconds: 1797437077
     }
   }
   address:
@@ -53727,7 +54584,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richelieu-vanier-community-centre"
     _date {
-      seconds: 1797393873
+      seconds: 1797437080
     }
   }
   address:
@@ -54388,7 +55245,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richmond-memorial-community-centre"
     _date {
-      seconds: 1797393875
+      seconds: 1797437082
     }
   }
   address:
@@ -54625,7 +55482,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/rideauview-community-centre"
     _date {
-      seconds: 1797393877
+      seconds: 1797437083
     }
   }
   address:
@@ -55238,7 +56095,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/rockcliffe-park-community-centre"
     _date {
-      seconds: 1797393879
+      seconds: 1797437086
     }
   }
   address:
@@ -55262,7 +56119,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ron-kolbus-lakeside-centre"
     _date {
-      seconds: 1797393882
+      seconds: 1797437087
     }
   }
   address:
@@ -55276,7 +56133,7 @@ facilities {
   special_hours_html:
     "<ul>\n"
     "<li><span><strong>Friday, December 25</strong>, closed</span></li>\n"
-    "<li><span><strong>Thursday, January 1</strong>, closed</span></li>\n"
+    "<li><span><strong>Friday, January 1</strong>, closed</span></li>\n"
     "</ul>\n"
     "<h3>Notice</h3>\n"
     "<p>Outdoor washrooms are closed for the season.</p>"
@@ -55290,7 +56147,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/routhier-community-centre"
     _date {
-      seconds: 1797393882
+      seconds: 1797437089
     }
   }
   address:
@@ -55617,7 +56474,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/roy-g-hobbs-community-centre"
     _date {
-      seconds: 1797393886
+      seconds: 1797437092
     }
   }
   address:
@@ -55634,7 +56491,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena"
     _date {
-      seconds: 1797393887
+      seconds: 1797437095
     }
   }
   address:
@@ -55889,7 +56746,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-community-centre"
     _date {
-      seconds: 1797393889
+      seconds: 1797437095
     }
   }
   address:
@@ -55916,7 +56773,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sawmill-creek-community-centre-and-pool"
     _date {
-      seconds: 1797393891
+      seconds: 1797437097
     }
   }
   address:
@@ -56816,7 +57673,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/shenkman-arts-centre"
     _date {
-      seconds: 1797393893
+      seconds: 1797437100
     }
   }
   address:
@@ -56840,7 +57697,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/south-fallingbrook-community-centre"
     _date {
-      seconds: 1797393894
+      seconds: 1797437102
     }
   }
   address:
@@ -57447,7 +58304,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/southpointe-community-building"
     _date {
-      seconds: 1797393897
+      seconds: 1797437104
     }
   }
   address:
@@ -57472,7 +58329,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/splash-wave-pool"
     _date {
-      seconds: 1797393898
+      seconds: 1797437105
     }
   }
   address:
@@ -57485,15 +58342,7 @@ facilities {
   }
   special_hours_html:
     "<ul>\n"
-    "<li><strong>Tuesday, December 15</strong>\n"
-    "<ul>\n"
-    "<li>Public swim – wave tank and warm pool, 4:30 to 9 pm, <strong>cancelled</strong></li>\n"
-    "</ul>\n"
-    "</li>\n"
-    "</ul>\n"
-    "<h3><span>Winter Break hours</span></h3>\n"
-    "<ul>\n"
-    "<li><span><strong>Thursday, December 24</strong>, the facility is closed at 1 pm.</span></li>\n"
+    "<li><strong>T</strong><span><strong>hursday, December 24</strong>, the facility is closed at 1 pm.</span></li>\n"
     "<li><span><strong>December 25 and 26</strong>, closed</span></li>\n"
     "<li><span><strong>Friday, January 1</strong>, closed</span></li>\n"
     "</ul>"
@@ -58041,11 +58890,6 @@ facilities {
     _title: "Swim And Aquafitness"
     schedule_changes_html:
       "<ul>\n"
-      "<li><strong>Tuesday, December 15</strong>\n"
-      "<ul>\n"
-      "<li>Public swim – wave tank and warm pool, 4:30 to 9 pm, <strong>cancelled.</strong></li>\n"
-      "</ul>\n"
-      "</li>\n"
       "<li><span><strong>Monday, December 21 to Friday, January 1</strong></span>\n"
       "<ul>\n"
       "<li><span>See Winter Break schedule.</span></li>\n"
@@ -58417,7 +59261,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex"
     _date {
-      seconds: 1797393900
+      seconds: 1797437107
     }
   }
   address:
@@ -61779,7 +62623,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tanglewood-community-centre"
     _date {
-      seconds: 1797393903
+      seconds: 1797437110
     }
   }
   address:
@@ -61807,7 +62651,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/terry-fox-athletic-facility"
     _date {
-      seconds: 1797393905
+      seconds: 1797437112
     }
   }
   address:
@@ -61824,7 +62668,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena"
     _date {
-      seconds: 1797393909
+      seconds: 1797437115
     }
   }
   address:
@@ -62127,7 +62971,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata"
     _date {
-      seconds: 1797393911
+      seconds: 1797437117
     }
   }
   address:
@@ -62498,7 +63342,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/trend-arlington-community-building"
     _date {
-      seconds: 1797393913
+      seconds: 1797437120
     }
   }
   address:
@@ -62517,7 +63361,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/vernon-recreation-centre"
     _date {
-      seconds: 1797393915
+      seconds: 1797437122
     }
   }
   address:
@@ -62535,7 +63379,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena"
     _date {
-      seconds: 1797393917
+      seconds: 1797437123
     }
   }
   address:
@@ -62799,7 +63643,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/walter-baker-sports-centre"
     _date {
-      seconds: 1797393918
+      seconds: 1797437125
     }
   }
   address:
@@ -65081,7 +65925,7 @@ facilities {
   source {
     url: "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/westcliffe-community-building"
     _date {
-      seconds: 1797393921
+      seconds: 1797437128
     }
   }
   address:
