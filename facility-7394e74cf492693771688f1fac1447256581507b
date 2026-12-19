@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/mcnabb-arena-and-community-centre HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=sspBRT9PTVSbyHZRwKZihKxYJWsAAAAAQUIPAAAAAAC2zP/d3ZG1XGHzbLHy1xZH; nlbi_243507=lJHNCQo9EwdGDgl/aXmSIAAAAADD3wURLJbYlZhHaGZeg+DT; incap_ses_468_243507=lTrGDykgi2YeUhcrr6t+BqxYJWsAAAAA8KSAmdDID4pQJNiMzMM0sw==
+Cookie: visid_incap_243507=75Z0kcJmT2e9emy57Pf7BHIBJmsAAAAAQUIPAAAAAAAt6OhFd62ErV3rR4VDBZ1+; nlbi_243507=G+T0GRTsNF+bcyI/aXmSIAAAAACKyx6hZVq9tjf5zZs4YhaJ; incap_ses_1025_243507=1xUoc9C4plQRsgoWRYg5DnIBJmsAAAAA8ntQ7Sq7h7fHZ0T/94nMvg==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 66
+Age: 0
 Cache-Control: max-age=2764800, public
-Cache-Tags: HIT
+Cache-Tags: MISS
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Fri, 18 Dec 2026 16:03:40 GMT
-Etag: "1797609753-gzip"
+Date: Sat, 19 Dec 2026 04:03:45 GMT
+Etag: "1797653024-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Fri, 18 Dec 2026 16:02:33 GMT
+Last-Modified: Sat, 19 Dec 2026 04:03:44 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 38-3312734-3313542 SNNy RT(1797609645769 174747) q(0 0 0 -1) r(1 1) U24
+X-Iinfo: 53-61863797-61884376 SNNy RT(1797652850896 173913) q(0 1 1 -1) r(8 8) U24
 
-ce71
+d382
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -37,7 +37,7 @@ ce71
 <link rel="canonical" href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/mcnabb-arena-and-community-centre" />
 <meta name="dcterms.title" content="McNabb Arena and Community Centre" />
 <meta name="dcterms.creator" content="Recreation, Cultural and Facility Services" />
-<meta name="dcterms.date" content="2026-12-07" />
+<meta name="dcterms.date" content="2026-12-18" />
 <meta name="dcterms.type" content="place" />
 <meta name="dcterms.identifier" content="e7fc4298-dab2-48f4-b38b-76497c22e8ba" />
 <meta name="dcterms.source" content="1031619" />
@@ -192,7 +192,7 @@ ce71
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-8068ef231465f6ee9ac336d186b1e32924e2f4fa9795fc8c80bf4fbb749fc5a6">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-2d0f52384acdef1adba328c6c7b96440fe86a6a085cbb84f93ef278d27bb1147">
   
     
       
@@ -206,7 +206,7 @@ ce71
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-e9dd6eb843c97f961689d83501c44ce41752fadb79e2fcf62567d73edfa5f3d7">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-26b0ddebe94530a66b94854f474ea8fa81af262170e7ddefa728588115cd5d3c">
   
     
       
@@ -275,6 +275,27 @@ ce71
                                                                                     <div  class="col-md-4 col-sm-12 col-12 layout__region layout__region--main">
                         
                                                     
+
+
+  
+            <div class="field field--name-field-special-hours field--type-string field--label-hidden field__item"><h2  class="h3">Schedule change</h2>
+</div>
+      
+
+
+
+
+  
+            <div class="clearfix text-formatted field field--name-field-hours-details field--type-text-long field--label-hidden field__item"><ul>
+<li><strong>Friday, December 25</strong>
+<ul>
+<li>All drop-in skating and ice sports activities, cancelled.</li>
+</ul>
+</li>
+</ul></div>
+      
+
+
 
 
   
@@ -464,6 +485,18 @@ ce71
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><p><a class="btn btn-primary" href="https://reservation.frontdesksuite.ca/rcfs/arenamcnabb">Ice sports - Reserve a spot at McNabb Arena</a></p></div>
       
       </div>
+  <div class="paragraph paragraph--type--text-block paragraph--view-mode--default">
+          
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3>Schedule change</h3>
+<ul>
+<li><strong>Friday, December 25</strong>
+<ul>
+<li>All drop-in skating and ice sports activities, cancelled.</li>
+</ul>
+</li>
+</ul></div>
+      
+      </div>
   <div class="paragraph paragraph--type--table paragraph--view-mode--default">
           <div class="table-responsive">
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><table><caption>McNabb Arena - ice sports - September 23 to December 30</caption><thead><tr><td>&nbsp;</td><th scope="col">Monday</th><th scope="col">Tuesday</th><th scope="col">Wednesday</th><th scope="col">Thursday</th><th scope="col">Friday</th><th scope="col">Saturday</th><th scope="col">Sunday</th></tr></thead><tbody><tr><th scope="row"><strong>Stick and puck - preschool and child (3 to 12 years old)</strong></th><td>n/a</td><td>n/a</td><td>5 – 5:50 pm&nbsp;</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td></tr><tr><th scope="row">Stick and Puck - youth and adult (13+ years)&nbsp;</th><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td><td>4 – 4:50 pm &nbsp;</td><td>n/a</td><td>n/a</td></tr></tbody></table></div>
@@ -555,6 +588,18 @@ ce71
 <p><a href="https://ottawa.ca/en/recreation-and-parks/drop-activities">Drop-in activities: descriptions, fees, membership, and cancellation information.</a>&nbsp;</p>
 <p><a href="https://ottawa.ca/en/recreation-and-parks/skating/drop-skating/indoor-public-skating-rules">Safety and regulations</a></p>
 <p>Reservations not required.</p></div>
+      
+      </div>
+  <div class="paragraph paragraph--type--text-block paragraph--view-mode--default">
+          
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3>Schedule change</h3>
+<ul>
+<li><strong>Friday, December 25</strong>
+<ul>
+<li>All drop-in skating and ice sports activities, cancelled.</li>
+</ul>
+</li>
+</ul></div>
       
       </div>
   <div class="paragraph paragraph--type--table paragraph--view-mode--default">
