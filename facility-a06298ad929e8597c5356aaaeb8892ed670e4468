@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/jack-charron-arena HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=NBNcVLwNQ2egVCBnKg+P8EFNKWsAAAAAQUIPAAAAAACMK3dG+NIKg93rPP8Rv2++; nlbi_243507=uVArN/r6RVmi9hObaXmSIAAAAAAExeS4jRX79mZOdx0iqT7U; incap_ses_197_243507=4mc9Lgsc+S2tEofy3+K7AkFNKWsAAAAAqbY7QZ8sI8jOPTdSamupCQ==
+Cookie: visid_incap_243507=1PATPmigSQaJ7xxy4ktZy+31KWsAAAAAQUIPAAAAAADePEdeVMRK+vLIa79Pp5LX; nlbi_243507=nqnYcCHI1TceEDISaXmSIAAAAABKQHrUnac8O0sZ+lBMrkj1; incap_ses_367_243507=379hEOxqxj84nQPMvNgXBe31KWsAAAAAW61Iy07L7foiRoG4fXdIBg==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 156
+Age: 0
 Cache-Control: max-age=2764800, public
-Cache-Tags: HIT
+Cache-Tags: MISS
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Mon, 21 Dec 2026 16:03:12 GMT
-Etag: "1797868797-gzip"
+Date: Tue, 22 Dec 2026 04:02:52 GMT
+Etag: "1797912171-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Mon, 21 Dec 2026 15:59:57 GMT
+Last-Modified: Tue, 22 Dec 2026 04:02:51 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 48-18140226-18154203 SNNy RT(1797868866451 126028) q(0 0 0 -1) r(1 1) U24
+X-Iinfo: 53-16316631-16316647 SNNy RT(1797912045929 125930) q(0 1 1 -1) r(4 4) U24
 
-b685
+ba05
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -37,7 +37,7 @@ b685
 <link rel="canonical" href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena" />
 <meta name="dcterms.title" content="Jack Charron Arena" />
 <meta name="dcterms.creator" content="Recreation, Cultural and Facility Services" />
-<meta name="dcterms.date" content="2026-12-18" />
+<meta name="dcterms.date" content="2026-12-21" />
 <meta name="dcterms.type" content="place" />
 <meta name="dcterms.identifier" content="b80bf478-683c-4df0-8b1d-d164b6263480" />
 <meta name="dcterms.source" content="1031599" />
@@ -192,7 +192,7 @@ b685
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-f915c16829ea572a3783b264ec19cc2539ab53f69e8fde357165ccd0cc0f5e23">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-a8e7a3f60149d08a3ae53258a172df02b456c260c39e8bb87a973ac9b7170ede">
   
     
       
@@ -206,7 +206,7 @@ b685
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-b097f150f42f4cb6da0a41d64e041c7288f1236a01cb42b1255ee3e433866bbf">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-78b9c6fce919511698d3b2887fef9d5d829c075f60c7804f7b8b32c6464e85f2">
   
     
       
@@ -269,23 +269,15 @@ b685
 
 
   
-            <div class="field field--name-field-special-hours field--type-string field--label-hidden field__item"><h2  class="h3">Holiday skates added</h2>
-</div>
-      
-
-
-
-
-  
-            <div class="clearfix text-formatted field field--name-field-hours-details field--type-text-long field--label-hidden field__item"><ul>
-<li><strong>Monday, December 21</strong>
+            <div class="clearfix text-formatted field field--name-field-hours-details field--type-text-long field--label-hidden field__item"><h3><strong>Notice: Tuesday, November 22</strong></h3>
+<p>No drop-in skating available at this location.</p>
+<p>You can find additional Holiday Skates running at <a href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena">W. Erskine Johnston Arena</a> and <a href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata">Tony Graham Recreation Complex</a>.</p>
+<h3>Holiday skates added</h3>
+<ul>
+<li><strong>Tuesday, December 29</strong>
 <ul>
 <li>Family Skate, noon to 12:50 pm</li>
 <li>Public Skate, 1 to 1:50 pm</li>
-</ul>
-</li>
-<li><strong>Tuesday, December 29</strong>
-<ul>
 <li>Stick and puck - preschool to youth (3 to 17 years), 2 to 2:50 pm (<strong>reservations required</strong>)</li>
 </ul>
 </li>
@@ -493,16 +485,19 @@ b685
       </div>
   <div class="paragraph paragraph--type--text-block paragraph--view-mode--default">
           
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3>Notice: <strong>Tuesday, November 22</strong></h3>
+<p>No drop-in skating available at this location.</p>
+<p>You can find additional Holiday Skates running at <a href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena">W. Erskine Johnston Arena</a> and <a href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata">Tony Graham Recreation Complex</a>.</p></div>
+      
+      </div>
+  <div class="paragraph paragraph--type--text-block paragraph--view-mode--default">
+          
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3>Holiday skates added</h3>
 <ul>
-<li><strong>Monday, December 21</strong>
+<li><strong>Tuesday, December 29</strong>
 <ul>
 <li>Family Skate, noon to 12:50 pm</li>
 <li>Public Skate, 1 to 1:50 pm</li>
-</ul>
-</li>
-<li><strong>Tuesday, December 29</strong>
-<ul>
 <li>Stick and puck - preschool to youth (3 to 17 years), 2 to 2:50 pm (<strong>reservations required</strong>)</li>
 </ul>
 </li>
