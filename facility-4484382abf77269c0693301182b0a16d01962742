@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=4SJA3kWbTL6+Ujq5L4ay9rGeKmsAAAAAQUIPAAAAAADmInhJxgcrsxslc3GemNYZ; nlbi_243507=b94lJG13jyGbwKT4aXmSIAAAAADidVm78aYMgiSty5z8ZKuW; incap_ses_1022_243507=iTXBYm5wlEpsEmQk198uDrGeKmsAAAAABsMg4++A20Niy+Rhawv7xA==
+Cookie: visid_incap_243507=VVGtypq9SMO7HNIFBDLtVnFHK2sAAAAAQUIPAAAAAACz+upe6v+YmSVZMQ4Zukpi; nlbi_243507=vjM5Fhrbrhyd7/O8aXmSIAAAAADjIDUMTXd5rnrCCDpX0GKH; incap_ses_470_243507=/ZQxeRHAIiF7PTp4rMaFBnJHK2sAAAAAujU9nqRWhlMMYk8qR5U1Qg==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 0
+Age: 456
 Cache-Control: max-age=2764800, public
-Cache-Tags: MISS
+Cache-Tags: HIT
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Tue, 22 Dec 2026 16:02:49 GMT
-Etag: "1797955369-gzip"
+Date: Wed, 23 Dec 2026 04:02:50 GMT
+Etag: "1797998112-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Tue, 22 Dec 2026 16:02:49 GMT
+Last-Modified: Wed, 23 Dec 2026 03:55:12 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 25-9011754-9009812 SNNy RT(1797955249436 119972) q(0 1 1 -1) r(4 4) U24
+X-Iinfo: 40-5056188-5056189 SNNy RT(1797998450134 119918) q(0 1 1 -1) r(1 1) U24
 
-c482
+c5e0
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -37,7 +37,7 @@ c482
 <link rel="canonical" href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena" />
 <meta name="dcterms.title" content="Howard Darwin Centennial Arena" />
 <meta name="dcterms.creator" content="Recreation, Cultural and Facility Services" />
-<meta name="dcterms.date" content="2026-12-21" />
+<meta name="dcterms.date" content="2026-12-22" />
 <meta name="dcterms.type" content="place" />
 <meta name="dcterms.identifier" content="3ced3429-08b3-4ddf-b52e-b95d250f1c04" />
 <meta name="dcterms.source" content="1031578" />
@@ -192,7 +192,7 @@ c482
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-9a80e3b51e92852a7acfb83e4f97d658478b691ca4f16cd7cd6c8058a639c330">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-08c3b467ab810a0ff4daa6d22fe800bd06d3beea6b929b4df342156e5b1f06a7">
   
     
       
@@ -206,7 +206,7 @@ c482
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-c6ae83654705a27630d387b6638c7b273c91bf783c17f725f16afbd4e9b01846">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-cac159e491c6f644cd4cd06295faff9f3cbd8e4346f1929b5516b114ef3e941e">
   
     
       
@@ -286,6 +286,11 @@ c482
 <li><strong>Saturday, December 26</strong>
 <ul>
 <li>All drop-in skating, cancelled</li>
+</ul>
+</li>
+<li><strong>Friday, January 1</strong>
+<ul>
+<li>All drop-in skating and ice sports, cancelled</li>
 </ul>
 </li>
 </ul>
@@ -515,6 +520,11 @@ c482
 <li>All drop-in skating and ice sports, cancelled</li>
 </ul>
 </li>
+<li><strong>Friday, January 1</strong>
+<ul>
+<li>All drop-in skating and ice sports, cancelled</li>
+</ul>
+</li>
 </ul></div>
       
       </div>
@@ -608,7 +618,7 @@ c482
       </div>
   <div class="paragraph paragraph--type--text-block paragraph--view-mode--default">
           
-            <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3>Schedule changes</h3>
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3><strong>Schedule changes</strong></h3>
 <ul>
 <li><strong>Friday, December 25</strong>
 <ul>
@@ -618,6 +628,11 @@ c482
 <li><strong>Saturday, December 26</strong>
 <ul>
 <li>All drop-in skating, cancelled</li>
+</ul>
+</li>
+<li><strong>Friday, January 1</strong>
+<ul>
+<li>All drop-in skating and ice sports, cancelled</li>
 </ul>
 </li>
 </ul></div>
@@ -1119,7 +1134,7 @@ Thank you for considering to help out.
 <script src="https://siteimproveanalytics.com/js/siteanalyze_876116.js"></script>
 <script src="/sites/default/files/js/js_LGOBAu_Vx6h6WY2s156wrPbjz9it26eNE7C_B1TZSSA.js?scope=footer&amp;delta=6&amp;language=en&amp;theme=ottca_theme&amp;include=eJx9TtsOwiAM_SE2XvwfUliD1bISKG7z68VojPjgy8m5tD31Ilq1QD5Z_6HTpU4MilUN7sq0Xu1SWgae39JEkcjoFKKNHX71DBfYRzMZhvthn2BENYDTMya0_mDYmHrVtxuEGXLtyxL7jSF7PuAoyFoH-8XDGdSL_iZtnzdaIo5BDaX3YBlNUqSUi9xwghX4UArVZMktu9rKDQ_7LXqyYfHkMHlc7KCmwISr_h9pVSXRHcsDjyGbww"></script>
 
-  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=61&cb=1032759306" async></script></body>
+  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=61&cb=1551367029" async></script></body>
 </html>
 
 
