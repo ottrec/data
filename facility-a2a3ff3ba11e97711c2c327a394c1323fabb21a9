@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=xrZPN2C0Qy6swyhnJomdlfE7L2sAAAAAQUIPAAAAAACreQ+Wp7VOA0kvEknKJr28; nlbi_243507=y2twc90kRnVuEk/raXmSIAAAAAD/RsW4xiNoCwcI9tELOoE7; incap_ses_187_243507=gjA2RKkVuEUteCEq61uYAvI7L2sAAAAAuI9+DSsRB5/K6uDwGAlMHg==
+Cookie: visid_incap_243507=blAI+6VcT42ZyreHp8SEYa/kL2sAAAAAQUIPAAAAAADl/kKr+9Milacbfz6uZ+ot; nlbi_243507=6lhOAGRjbhkeErB6aXmSIAAAAAB4V1GXRGSu3qcYGp0ESCq1; incap_ses_1017_243507=wm9MXvBWO2BAkfU+SxwdDq/kL2sAAAAAQFGDLKhkjAMrtbrxUqSfJA==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 0
+Age: 80
 Cache-Control: max-age=2764800, public
-Cache-Tags: MISS
+Cache-Tags: HIT
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Sat, 26 Dec 2026 04:03:02 GMT
-Etag: "1798257780-gzip"
+Date: Sat, 26 Dec 2026 16:02:58 GMT
+Etag: "1798300896-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Sat, 26 Dec 2026 04:03:00 GMT
+Last-Modified: Sat, 26 Dec 2026 16:01:36 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 51-55526641-55526666 SNNy RT(1798257650843 129906) q(0 0 0 -1) r(13 13) U24
+X-Iinfo: 29-3701257-3701259 SNNy RT(1798300848198 130047) q(0 0 0 -1) r(0 0) U24
 
-deb0
+db96
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -37,7 +37,7 @@ deb0
 <link rel="canonical" href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre" />
 <meta name="dcterms.title" content="Jim Durrell Recreation Centre" />
 <meta name="dcterms.creator" content="Recreation, Cultural and Facility Services" />
-<meta name="dcterms.date" content="2026-12-21" />
+<meta name="dcterms.date" content="2026-12-26" />
 <meta name="dcterms.type" content="place" />
 <meta name="dcterms.identifier" content="491009d0-038e-44b1-a20a-d9d7995af361" />
 <meta name="dcterms.source" content="1031625" />
@@ -192,7 +192,7 @@ deb0
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-0234736dcf60e5451693b5e27dd26a69c9fdff403964151562ce0081b6683c64">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-31c4bff8f5ae4dc8bb3afa240d46bf4284ffc8cde97b1199d2f67d5c3f9ff515">
   
     
       
@@ -206,7 +206,7 @@ deb0
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-33ba99dde3db27c0f394dab16bd03ec86edc1add59e0b8fcb109770fc0f4148a">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-48fb7708597f3d31372b047f22401ef44c0839f0335b4241edfbb90608e476ca">
   
     
       
@@ -278,7 +278,7 @@ deb0
 
 
   
-            <div class="field field--name-field-special-hours field--type-string field--label-hidden field__item"><h2  class="h3">Schedule change</h2>
+            <div class="field field--name-field-special-hours field--type-string field--label-hidden field__item"><h2  class="h3">Winter Break hours</h2>
 </div>
       
 
@@ -287,16 +287,7 @@ deb0
 
   
             <div class="clearfix text-formatted field field--name-field-hours-details field--type-text-long field--label-hidden field__item"><ul>
-<li><span dir="ltr"><strong>Thursday, December 24</strong></span>
-<ul>
-<li><span dir="ltr">All drop-in ice sports, <strong>cancelled</strong></span></li>
-</ul>
-</li>
-</ul>
-<h4><span>Winter Break hours</span></h4>
-<ul>
-<li><strong>Thursday, December 24, </strong><span>9 am to 2:30 pm</span><strong>&nbsp;</strong></li>
-<li><strong>Friday, December 25 and </strong><span><strong>Saturday, December 26</strong>, closed</span></li>
+<li><span><strong>Saturday, December 26</strong>, closed</span></li>
 <li><strong>Thursday, December 31, </strong><span>9 am to 2:30 pm</span><strong>&nbsp;</strong></li>
 <li><strong>Friday, January 1, </strong><span>closed&nbsp;</span></li>
 </ul></div>
@@ -520,11 +511,6 @@ deb0
           
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3>Schedule changes</h3>
 <ul>
-<li><span><strong>Friday, December 25</strong></span>
-<ul>
-<li><span>The facility is closed and all programs cancelled.</span></li>
-</ul>
-</li>
 <li><span><strong>Friday, January 1</strong></span>
 <ul>
 <li><span>The facility is closed and all programs cancelled.</span></li>
@@ -645,16 +631,6 @@ deb0
           
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><h3>Schedule changes</h3>
 <ul>
-<li><span dir="ltr"><strong>Thursday, December 24</strong></span>
-<ul>
-<li><span dir="ltr">All drop-in ice sports, cancelled</span></li>
-</ul>
-</li>
-<li><span><strong>Friday, December 25</strong></span>
-<ul>
-<li><span>The facility is closed and all programs cancelled.</span></li>
-</ul>
-</li>
 <li><span><strong>Friday, January 1</strong></span>
 <ul>
 <li><span>The facility is closed and all programs cancelled.</span></li>
