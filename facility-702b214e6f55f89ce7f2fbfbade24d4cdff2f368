@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing/earl-armstrong-arena HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=ZIWn3SIPTHiDU4JC5XzVyK8qNWsAAAAAQUIPAAAAAAA3oJqcB2tkjHpPFTYNHUFV; nlbi_243507=fACSD/xHy1aJ1avEaXmSIAAAAAAHdrZutgnnzyjsdlSnvsXQ; incap_ses_2212_243507=NgQLF0+4kUgCiDEmbZqyHq8qNWsAAAAAlnPTetnNZvGEtXliX1JOvQ==
+Cookie: visid_incap_243507=BaG2yFWSTM+LKhS/XZdWd4DTNWsAAAAAQUIPAAAAAABbMgefUF+vVs2qeiBof/5k; nlbi_243507=DwY2egujwhQvxVAQaXmSIAAAAACfTnRoK3pUsY5JYHWrU/lD; incap_ses_100_243507=3jymCSOi+FcOfUTd5UVjAYDTNWsAAAAAyHxGrroBTdKJL3sFHKcwmA==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 348
+Age: 0
 Cache-Control: max-age=2764800, public
-Cache-Tags: HIT
+Cache-Tags: MISS
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Wed, 30 Dec 2026 16:02:07 GMT
-Etag: "1798646177-gzip"
+Date: Thu, 31 Dec 2026 04:02:25 GMT
+Etag: "1798689745-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Wed, 30 Dec 2026 15:56:17 GMT
+Last-Modified: Thu, 31 Dec 2026 04:02:25 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 44-55056783-55054284 SNNy RT(1798646447564 79943) q(0 0 0 -1) r(1 1) U24
+X-Iinfo: 45-62870063-62870077 SNNy RT(1798689664071 80921) q(0 0 0 -1) r(7 7) U24
 
-c2e0
+c7f0
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -37,7 +37,7 @@ c2e0
 <link rel="canonical" href="https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/earl-armstrong-arena" />
 <meta name="dcterms.title" content="Earl Armstrong Arena" />
 <meta name="dcterms.creator" content="Recreation, Cultural and Facility Services" />
-<meta name="dcterms.date" content="2026-12-20" />
+<meta name="dcterms.date" content="2026-12-30" />
 <meta name="dcterms.type" content="place" />
 <meta name="dcterms.identifier" content="712054ac-c24a-462d-b6ef-32cd8fd82e75" />
 <meta name="dcterms.source" content="1031572" />
@@ -192,7 +192,7 @@ c2e0
 
 
 
-  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-1b3aa08edac00ead314fd80df74bce3c31397b759e9f14d6450b78a1356549cd">
+  <div><div class="view view-alert view-id-alert view-display-id-alert_related_block js-view-dom-id-564d3497bdfa52d9c5e28483490796bcdb3d9a6cfdf11500eeaa106566d9accb">
   
     
       
@@ -206,7 +206,7 @@ c2e0
 
 
 
-  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-5e0cd1f29e2fa70e45b41b0a23c5d38435f062c6749f37b9a41e6f46963c4fc0">
+  <div><div class="view view-status view-id-status view-display-id-status_related_block js-view-dom-id-7bb1951a3aab2884d7d3f009d248387065b0e90f5f29379bbe6b8c101ecced47">
   
     
       
@@ -266,6 +266,27 @@ c2e0
                                                                                     <div  class="col-md-4 col-sm-12 col-12 layout__region layout__region--main">
                         
                                                     
+
+
+  
+            <div class="field field--name-field-special-hours field--type-string field--label-hidden field__item"><h2  class="h3">Schedule change</h2>
+</div>
+      
+
+
+
+
+  
+            <div class="clearfix text-formatted field field--name-field-hours-details field--type-text-long field--label-hidden field__item"><ul>
+<li><strong>Thursday, December 31</strong>
+<ul>
+<li>All drop-in skating and ice sports, cancelled</li>
+</ul>
+</li>
+</ul></div>
+      
+
+
                         </div>
                                                                                                             <div  class="col-md-4 col-sm-12 col-12 layout__region layout__region--second">
                         
@@ -434,6 +455,18 @@ c2e0
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><p><a class="btn btn-primary" href="https://reservation.frontdesksuite.ca/rcfs/earlarmstrongarena">Reserve a spot at Earl Armstrong Arena</a></p></div>
       
       </div>
+  <div class="paragraph paragraph--type--text-block paragraph--view-mode--default">
+          
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><p><strong>Schedule change</strong></p>
+<ul>
+<li><strong>Thursday, December 31</strong>
+<ul>
+<li>All drop-in skating and ice sports, cancelled</li>
+</ul>
+</li>
+</ul></div>
+      
+      </div>
   <div class="paragraph paragraph--type--table paragraph--view-mode--default">
           <div class="table-responsive">
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><table><caption><span dir="ltr">Earl Armstrong Arena<strong>&nbsp;</strong>– ice sports – January 7 to April 8</span></caption><thead><tr><th>&nbsp;</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr></thead><tbody><tr><th>Stick and Puck or Ring – Preschool and Child (3 to 12 years)</th><td>n/a</td><td>n/a</td><td>n/a</td><td>4 - 4:50 pm</td><td>n/a</td><td>n/a</td><td>n/a</td></tr></tbody></table></div>
@@ -524,6 +557,18 @@ c2e0
             <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><p>The schedules listed in the charts below are subject to change.&nbsp;Holiday hours and programs may vary.</p>
 <p><a href="https://ottawa.ca/en/recreation-and-parks/drop-activities">Drop-in activities: descriptions, fees, membership, and cancellation information.</a>&nbsp;</p>
 <p><a href="https://www.ottawa.ca/en/recreation-and-parks/drop-activities/activity-descriptions-regulations-locations/skating-and-ice-sports/safety-and-supervision-skating">Safety and regulations</a></p></div>
+      
+      </div>
+  <div class="paragraph paragraph--type--text-block paragraph--view-mode--default">
+          
+            <div class="clearfix text-formatted field field--name-field-body field--type-text-long field--label-hidden field__item"><p><strong>Schedule change</strong></p>
+<ul>
+<li><strong>Thursday, December 31</strong>
+<ul>
+<li>All drop-in skating and ice sports, cancelled</li>
+</ul>
+</li>
+</ul></div>
       
       </div>
   <div class="paragraph paragraph--type--table paragraph--view-mode--default">
@@ -1017,7 +1062,7 @@ Thank you for considering to help out.
 <script src="https://siteimproveanalytics.com/js/siteanalyze_876116.js"></script>
 <script src="/sites/default/files/js/js_LGOBAu_Vx6h6WY2s156wrPbjz9it26eNE7C_B1TZSSA.js?scope=footer&amp;delta=6&amp;language=en&amp;theme=ottca_theme&amp;include=eJx9TtsOwiAM_SE2XvwfUliD1bISKG7z68VojPjgy8m5tD31Ilq1QD5Z_6HTpU4MilUN7sq0Xu1SWgae39JEkcjoFKKNHX71DBfYRzMZhvthn2BENYDTMya0_mDYmHrVtxuEGXLtyxL7jSF7PuAoyFoH-8XDGdSL_iZtnzdaIo5BDaX3YBlNUqSUi9xwghX4UArVZMktu9rKDQ_7LXqyYfHkMHlc7KCmwISr_h9pVSXRHcsDjyGbww"></script>
 
-  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=41&cb=1134707697" async></script></body>
+  <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=41&cb=719790924" async></script></body>
 </html>
 
 
