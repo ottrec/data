@@ -1,6 +1,6 @@
 GET /en/recreation-and-parks/facilities/place-listing?page=5 HTTP/1.1
 Host: ottawa.ca
-Cookie: visid_incap_243507=DeMh5UXvTOKuRGAD4a7poewkN2sAAAAAQUIPAAAAAABgcZwxjKTlTEsmF/3CpJet; nlbi_243507=0b9eLKDBExW8wpViaXmSIAAAAAAEDMuzGMRYyWpGs9yxCHbz; incap_ses_197_243507=Rai6EKfYNB00iseo5OK7AuwkN2sAAAAAgycc0OpAG6H5XN31Rpsuqw==
+Cookie: visid_incap_243507=HsPgEzWbT2aNyMMx5TPRpqnNN2sAAAAAQUIPAAAAAABdZ0BlLjC3UDvGKMNFsods; nlbi_243507=ViFaIXCCrFE3HkayaXmSIAAAAAAaHTs4qRjUrKdS5ZFTXmly; incap_ses_1023_243507=NqE+RKcl5gXQiUSLTG0yDqnNN2sAAAAA+/K/5egVFe1lVbK+KlYEIw==
 User-Agent: ottawa-rec-scraper-bot/0.1 (github.com/ottrec/scraper)
 X-Scraper-Secret: redacted-143b6237
 
@@ -8,25 +8,25 @@ HTTP/1.1 200 OK
 Transfer-Encoding: chunked
 Accept-Ranges: bytes
 Access-Control-Allow-Origin: *
-Age: 0
+Age: 60
 Cache-Control: max-age=2764800, public
-Cache-Tags: MISS
+Cache-Tags: HIT
 Connection: keep-alive
 Content-Language: en
 Content-Security-Policy: frame-ancestors 'self' https://myservice.ottawa.ca
 Content-Type: text/html; charset=UTF-8
-Date: Fri, 01 Jan 2027 04:05:05 GMT
-Etag: "1798776304-gzip"
+Date: Fri, 01 Jan 2027 16:05:02 GMT
+Etag: "1798819441-gzip"
 Expires: Sun, 19 Nov 1978 05:00:00 GMT
-Last-Modified: Fri, 01 Jan 2027 04:05:04 GMT
+Last-Modified: Fri, 01 Jan 2027 16:04:01 GMT
 Referrer-Policy: strict-origin-when-cross-origin
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 Vary: Cookie,Accept-Encoding
 X-Cdn: Imperva
 X-Content-Type-Options: nosniff
-X-Iinfo: 58-154592264-154592276 SNNy RT(1798776044633 260228) q(0 0 0 -1) r(11 11) U24
+X-Iinfo: 41-85128536-85164159 SNNN RT(1798819242345 259906) q(0 0 0 -1) r(1 1) U24
 
-d984
+d958
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="h-100">
@@ -240,7 +240,7 @@ d984
 
 
 
-  <div class="views-element-container"><div class="views-element-container"><div class="faceted-search-page view view-place-listing-search view-id-place_listing_search view-display-id-place_listing_search js-view-dom-id-6af58779c4ba5a31eabd2a799d616bd0bbea9e5db935f9c0f541e873a9a47d67">
+  <div class="views-element-container"><div class="faceted-search-page view view-place-listing-search view-id-place_listing_search view-display-id-place_listing_search js-view-dom-id-a1b7b54bf29dae09f65072ccf3ea85107af620038f56712ec33201fb837417f4">
   
     
       <div class="view-header">
@@ -361,7 +361,6 @@ d984
   
 
           </div>
-</div>
 </div>
 
 
